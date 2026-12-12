@@ -1,0 +1,69 @@
+{
+    "id": "lead_20261211_161519_71f1c3c5",
+    "conversation_id": "20ef4ea615c191d9288ee0854c8b76e3",
+    "name": "88009008000",
+    "phone": "+79509700916",
+    "email": "",
+    "company": "",
+    "industry": "",
+    "geography": "",
+    "scale": "",
+    "problem": "",
+    "need": "",
+    "desired_result": "",
+    "budget": "",
+    "tools_used": "",
+    "selection_criteria": "",
+    "objections": "",
+    "decision_maker": "",
+    "next_step": "",
+    "stage": "next_step_agreed",
+    "stage_history": [
+        {
+            "from": "new_contact",
+            "to": "contact_established",
+            "timestamp": 1796992778
+        },
+        {
+            "from": "contact_established",
+            "to": "audience_identified",
+            "timestamp": 1796992881
+        },
+        {
+            "from": "audience_identified",
+            "to": "situation_studied",
+            "timestamp": 1796993167
+        },
+        {
+            "from": "situation_studied",
+            "to": "problem_identified",
+            "timestamp": 1796993370
+        },
+        {
+            "from": "problem_identified",
+            "to": "implications_defined",
+            "timestamp": 1796993459
+        },
+        {
+            "from": "implications_defined",
+            "to": "need_formed",
+            "timestamp": 1796994735
+        },
+        {
+            "from": "need_formed",
+            "to": "solution_presented",
+            "timestamp": 1796994735
+        },
+        {
+            "from": "solution_presented",
+            "to": "next_step_agreed",
+            "timestamp": 1796994794
+        }
+    ],
+    "summary": "",
+    "source": "website_chat",
+    "status": "new",
+    "transferred": false,
+    "created_at": "2026-12-11 16:15:19",
+    "created_at_unix": 1796994919
+}

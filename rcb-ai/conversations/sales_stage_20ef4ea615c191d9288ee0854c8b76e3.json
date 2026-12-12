@@ -1,0 +1,54 @@
+{
+    "conversation_id": "20ef4ea615c191d9288ee0854c8b76e3",
+    "stage": "lead_transferred",
+    "history": [
+        {
+            "from": "new_contact",
+            "to": "contact_established",
+            "timestamp": 1796992778
+        },
+        {
+            "from": "contact_established",
+            "to": "audience_identified",
+            "timestamp": 1796992881
+        },
+        {
+            "from": "audience_identified",
+            "to": "situation_studied",
+            "timestamp": 1796993167
+        },
+        {
+            "from": "situation_studied",
+            "to": "problem_identified",
+            "timestamp": 1796993370
+        },
+        {
+            "from": "problem_identified",
+            "to": "implications_defined",
+            "timestamp": 1796993459
+        },
+        {
+            "from": "implications_defined",
+            "to": "need_formed",
+            "timestamp": 1796994735
+        },
+        {
+            "from": "need_formed",
+            "to": "solution_presented",
+            "timestamp": 1796994735
+        },
+        {
+            "from": "solution_presented",
+            "to": "next_step_agreed",
+            "timestamp": 1796994794
+        },
+        {
+            "from": "next_step_agreed",
+            "to": "lead_transferred",
+            "timestamp": 1796994919
+        }
+    ],
+    "created_at": 1796992778,
+    "updated_at": 1796994919,
+    "version": 1
+}

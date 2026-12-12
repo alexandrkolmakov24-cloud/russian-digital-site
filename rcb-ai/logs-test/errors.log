@@ -1,0 +1,10 @@
+[2026-12-12 08:22:49] [ERROR] Denied conversation access: not in session (conv=20ef4ea6)
+[2026-12-12 09:20:25] [ERROR] Denied conversation access: not in session (conv=a161651a)
+[2026-12-12 09:20:26] [ERROR] Denied conversation access: not in session (conv=5ee62cdb)
+[2026-12-12 09:21:11] [ERROR] Denied conversation access: not in session (conv=9a340d4b)
+[2026-12-12 09:21:43] [ERROR] Denied conversation access: not in session (conv=9a340d4b)
+[2026-12-12 09:22:39] [ERROR] Denied conversation access: not in session (conv=9a340d4b)
+[2026-12-12 09:22:43] [ERROR] Gemini error: Both cURL and file_get_contents failed. cURL: Operation timed out after 30002 milliseconds with 0 bytes received (errno=28) | conv=02abe306b23075299fa838035060a72e | req=23566c49-66b1-4195-8671-791f824ae26d
+[2026-12-12 09:23:24] [ERROR] Denied conversation access: not in session (conv=9a340d4b)
+[2026-12-12 09:24:10] [ERROR] Denied conversation access: not in session (conv=9a340d4b)
+[2026-12-12 09:24:42] [ERROR] Denied conversation access: not in session (conv=9a340d4b)

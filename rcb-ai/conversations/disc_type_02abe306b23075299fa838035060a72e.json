@@ -1,0 +1,15 @@
+{
+    "conversation_id": "02abe306b23075299fa838035060a72e",
+    "type": "unknown",
+    "confidence": 0.5,
+    "signal_counts": {
+        "S": 1,
+        "C": 1,
+        "D": 0,
+        "I": 0
+    },
+    "messages_analyzed": 1,
+    "created_at": 1797056503,
+    "updated_at": 1797056503,
+    "version": 1
+}

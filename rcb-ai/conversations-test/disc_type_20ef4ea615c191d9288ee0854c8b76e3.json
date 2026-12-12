@@ -1,0 +1,15 @@
+{
+    "conversation_id": "20ef4ea615c191d9288ee0854c8b76e3",
+    "type": "D",
+    "confidence": 0.93000000000000005,
+    "signal_counts": {
+        "D": 14,
+        "S": 1,
+        "I": 0,
+        "C": 0
+    },
+    "messages_analyzed": 10,
+    "created_at": 1796992778,
+    "updated_at": 1796994762,
+    "version": 1
+}

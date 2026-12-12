@@ -1,0 +1,209 @@
+{
+  "site": "Русский цифровой",
+  "base_url": "https://русскийцифровой.рф/",
+  "language": "ru",
+  "generated": "2026-11-17",
+  "description": "Сайт официального партнёра РЦБ: программа лояльности RC CITY и приложение RC PAY для малого и среднего бизнеса, тарифы, кейсы, калькулятор окупаемости, партнёрская программа.",
+  "sitemap": "https://русскийцифровой.рф/sitemap.xml",
+  "llms": "https://русскийцифровой.рф/llms.txt",
+  "llms_full": "https://русскийцифровой.рф/llms-full.txt",
+  "entity": {
+    "name": "Русский цифровой",
+    "alternateName": ["РЦБ", "Русский цифровой бизнес"],
+    "type": "DigitalEcosystem",
+    "role": "Сайт официального партнёра РЦБ: навигатор экосистемы сервисов и подключение программы лояльности RC CITY",
+    "note": "Это сайт партнёра, а не официальный сайт компании РЦБ. Условия и тарифы определяются договором и официальными документами; результат не гарантируется.",
+    "partner": {
+      "name": "KONTURBIZ",
+      "url": "https://konturbiz.ru/",
+      "role": "Центр цифровых решений: внедрение RC CITY и RC PAY, диагностика, запуск бизнеса"
+    },
+    "email": "info@konturbiz.ru",
+    "blog": "https://spark.ru/startup/rcbiz"
+  },
+  "facts": {
+    "tariffs": [
+      {"name": "Лайт", "price_rub_per_year": 0, "limits": "1 юрлицо, 5 торговых точек, 20 товаров"},
+      {"name": "Промо", "price_rub_per_year": 18000, "limits": "15 юрлиц, 15 торговых точек, 150 товаров, 2 рассылки в Telegram в неделю"},
+      {"name": "Про+", "price_rub_per_year": 39000, "limits": "30 юрлиц, 30 торговых точек, товары без ограничения, 1 рассылка в Telegram в день"}
+    ],
+    "partner_levels": [
+      {"name": "Профи", "price_rub": 250000, "purpose": "старт работы с бизнес-клиентами"},
+      {"name": "Профи+", "price_rub": 450000, "purpose": "масштаб, команда, партнёрская структура"}
+    ],
+    "launch_time": "ориентир 7–14 дней",
+    "scale_by_company_data": {"clients": "830 тыс.+", "points": "20,8 тыс.+", "partner_offices": "160+"},
+    "income_not_guaranteed": true,
+    "updated": "2026-11-17"
+  },
+  "pages": [
+    {
+      "url": "https://русскийцифровой.рф/",
+      "path": "/",
+      "title": "Русский цифровой (РЦБ): программа лояльности и сервисы для бизнеса",
+      "description": "Экосистема для клиентов, бизнеса и партнёров: RC CITY, RC PAY, тарифы, кейсы, партнёрская программа и обучение.",
+      "type": "WebPage",
+      "sections": [
+        {"id": "ecosystem", "name": "Экосистема"},
+        {"id": "products", "name": "Продукты"},
+        {"id": "business", "name": "Для бизнеса"},
+        {"id": "diagnostics", "name": "Диагностика KONTURSCAN"},
+        {"id": "partners", "name": "Для партнёров"},
+        {"id": "knowledge", "name": "Знания и сообщество"},
+        {"id": "how-it-works", "name": "Как работает программа лояльности"},
+        {"id": "cases", "name": "Примеры внедрения"},
+        {"id": "faq", "name": "Частые вопросы"},
+        {"id": "contact", "name": "Контакт / заявка"},
+        {"id": "solutions", "name": "Что нужно решить?"}
+      ]
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-magazina/",
+      "path": "/programma-loyalnosti-dlya-magazina/",
+      "title": "Программа лояльности для магазина: цена от 0 ₽, запуск за 7–14 дней",
+      "description": "Виды программ лояльности, стоимость, запуск за 7–14 дней, показатели точек и FAQ.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-kofeen-i-kafe/",
+      "path": "/programma-loyalnosti-dlya-kofeen-i-kafe/",
+      "title": "Программа лояльности для кофеен и кафе: цена от 0 ₽",
+      "description": "Баллы за покупки, QR на кассе, тарифы от 0 ₽ и особенности ниши.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-salona-krasoty/",
+      "path": "/programma-loyalnosti-dlya-salona-krasoty/",
+      "title": "Программа лояльности для салона красоты: цена от 0 ₽",
+      "description": "Программа лояльности RC CITY для салонов красоты: механика, тарифы, запуск.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-stroymaterialov/",
+      "path": "/programma-loyalnosti-dlya-stroymaterialov/",
+      "title": "Программа лояльности для магазина стройматериалов: цена от 0 ₽",
+      "description": "Редкие покупки и большой чек, механики, тарифы RC CITY, показатели «Гамма» и «Сад и Огород».",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-restorana/",
+      "path": "/programma-loyalnosti-dlya-restorana/",
+      "title": "Программа лояльности для ресторана: от 0 ₽",
+      "description": "Баллы за заказы, QR при расчёте, push на карту Wallet, RC PROCESSING. Тарифы от 0 ₽.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-uslug/",
+      "path": "/programma-loyalnosti-dlya-uslug/",
+      "title": "Программа лояльности для сферы услуг: от 0 ₽",
+      "description": "Автосервис, автомойка, фитнес, клиника: механики по сценариям, оговорки по регулированию, тарифы.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-aptek/",
+      "path": "/programma-loyalnosti-dlya-aptek/",
+      "title": "Программа лояльности для аптеки: от 0 ₽",
+      "description": "Сеть точек, ограничения на лекарства (согласовать с юристом), механики, тарифы.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/programma-loyalnosti-dlya-internet-magazina/",
+      "path": "/programma-loyalnosti-dlya-internet-magazina/",
+      "title": "Программа лояльности для интернет-магазина",
+      "description": "Онлайн-заказы, витрина в RC PAY, RC MARKET; что уточнить перед подключением, тарифы.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/tarify-rc-city/",
+      "path": "/tarify-rc-city/",
+      "title": "Тарифы RC CITY: от 0 ₽, «Промо» 18 000 ₽ и «Про+» 39 000 ₽ в год",
+      "description": "Состав и лимиты тарифов «Лайт», «Промо» и «Про+», как выбрать тариф.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/keysy/",
+      "path": "/keysy/",
+      "title": "Кейсы RC CITY: примеры программы лояльности с цифрами",
+      "description": "Шесть точек с показателями продаж, транзакций, среднего чека и оцифрованных клиентов (данные презентации RC CITY).",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/loyalty-calculator/",
+      "path": "/loyalty-calculator/",
+      "title": "Калькулятор окупаемости программы лояльности RC CITY",
+      "description": "Прогноз на 12 месяцев с учётом тарифа, баллов, оттока и эквайринга; три сценария; PDF-отчёт. Результат — прогноз, а не гарантия.",
+      "type": "WebApplication"
+    },
+    {
+      "url": "https://русскийцифровой.рф/partnerstvo/",
+      "path": "/partnerstvo/",
+      "title": "Партнёрская программа РЦБ: Профи и Профи+",
+      "description": "Уровни партнёрства, инструменты кабинета, источники дохода. Доход не гарантируется.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/o-partnere/",
+      "path": "/o-partnere/",
+      "title": "Команда KONTURBIZ: внедрение RC CITY под ключ",
+      "description": "Кто внедряет RC CITY и RC PAY, этапы внедрения, дополнительные услуги и контакты.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/lichnyy-kabinet/",
+      "path": "/lichnyy-kabinet/",
+      "title": "Личный кабинет Русский цифровой — вход в RC OFFICE",
+      "description": "Как войти в кабинет партнёра RC OFFICE и что в нём доступно.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/docs/",
+      "path": "/docs/",
+      "title": "Документы и материалы — Русский цифровой",
+      "description": "Политика обработки персональных данных, партнёрская презентация, кейсы и инструкция к калькулятору.",
+      "type": "WebPage"
+    },
+    {
+      "url": "https://русскийцифровой.рф/docs/privacy/",
+      "path": "/docs/privacy/",
+      "title": "Политика обработки персональных данных — Русский цифровой",
+      "description": "Оператор, цели, сроки хранения и права пользователя.",
+      "type": "WebPage"
+    }
+  ],
+  "products": [
+    {"name": "RC PAY", "audience": "client", "url": "https://konturbiz.ru/pages/partners/rc-pay/"},
+    {"name": "RC MARKET", "audience": "client"},
+    {"name": "RC CITY", "audience": "business", "url": "https://konturbiz.ru/pages/services/loyalty.html"},
+    {"name": "RC KASSA / RC PROCESSING", "audience": "business", "url": "https://konturbiz.ru/pages/partners/payment-terminals/"},
+    {"name": "САМО", "audience": "business", "url": "https://konturbiz.ru/pages/partners/samo/"},
+    {"name": "RC OFFICE", "audience": "partner"},
+    {"name": "RC WIKI", "audience": "partner"},
+    {"name": "RC SHOW", "audience": "ecosystem"},
+    {"name": "Курсир", "audience": "ecosystem"},
+    {"name": "РДО", "audience": "ecosystem", "url": "https://konturbiz.ru/pages/partners/rdo/"},
+    {"name": "ИнФинТех", "audience": "partner"},
+    {"name": "ЖНК «ХОУМ»", "audience": "partner"}
+  ],
+  "documents": [
+    {
+      "title": "Партнёрская модель Русский цифровой — Профи и Профи+",
+      "url": "https://русскийцифровой.рф/assets/docs/rc-partner-profi.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "title": "Успешные кейсы RC CITY",
+      "url": "https://русскийцифровой.рф/assets/docs/rc-city-cases.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "title": "Инструкция к калькулятору RC CITY",
+      "url": "https://русскийцифровой.рф/assets/docs/instrukciya-kalkulyatora-rc-city.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "title": "Документы ЖНК «Хоум»",
+      "url": "https://русскийцифровой.рф/assets/docs/rc-home.pdf",
+      "type": "application/pdf"
+    }
+  ]
+}

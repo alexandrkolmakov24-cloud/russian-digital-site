@@ -1,0 +1,39 @@
+{
+    "id": "lead_20261211_154412_3b5ec739",
+    "conversation_id": "20ef4ea615c191d9288ee0854c8b76e3",
+    "name": "санек",
+    "phone": "+79509700916",
+    "email": "",
+    "company": "",
+    "industry": "",
+    "geography": "",
+    "scale": "",
+    "problem": "",
+    "need": "",
+    "desired_result": "",
+    "budget": "",
+    "tools_used": "",
+    "selection_criteria": "",
+    "objections": "",
+    "decision_maker": "",
+    "next_step": "",
+    "stage": "audience_identified",
+    "stage_history": [
+        {
+            "from": "new_contact",
+            "to": "contact_established",
+            "timestamp": 1796992778
+        },
+        {
+            "from": "contact_established",
+            "to": "audience_identified",
+            "timestamp": 1796992881
+        }
+    ],
+    "summary": "",
+    "source": "website_chat",
+    "status": "new",
+    "transferred": false,
+    "created_at": "2026-12-11 15:44:12",
+    "created_at_unix": 1796993052
+}

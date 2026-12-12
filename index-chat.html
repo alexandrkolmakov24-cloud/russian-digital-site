@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Тест чат-бота — RCB v2.2</title>
+    <style>
+        body { font: 16px/1.6 'Segoe UI', system-ui, sans-serif; background: #fafafa; color: #333; margin: 0; padding: 40px 20px; }
+        .container { max-width: 700px; margin: 0 auto; }
+        h1 { color: #d32f2f; margin-bottom: 8px; }
+        .lead { color: #666; margin-bottom: 30px; }
+        .info { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .info h2 { margin-top: 0; color: #333; font-size: 18px; }
+        .info ul { margin: 0; padding-left: 20px; }
+        .info li { margin: 6px 0; }
+        .nav { margin-top: 20px; }
+        .nav a { display: inline-block; padding: 10px 20px; background: #d32f2f; color: #fff; text-decoration: none; border-radius: 6px; margin-right: 10px; }
+        .nav a.gray { background: #666; }
+        code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-family: Consolas, monospace; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Чат-бот Александр — v2.2</h1>
+        <p class="lead">Тестовая страница для проверки чат-виджета на локальном хостинге.</p>
+
+        <div class="info">
+            <h2>Как протестировать</h2>
+            <ul>
+                <li>Чат-виджет появится в правом нижнем углу через 1 секунду</li>
+                <li>Нажмите на красную кнопку — откроется окно</li>
+                <li>Напишите: <code>привет</code> — Александр представится</li>
+                <li>Спросите: <code>у меня кофейня, как подключиться?</code></li>
+                <li>Напишите: <code>сколько стоит</code> — сработает быстрый ответ</li>
+                <li>Если Gemini недоступен — появится форма заявки</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h2>Что проверено в v2.2</h2>
+            <ul>
+                <li><strong>История в contents[]</strong> — Александр помнит контекст диалога</li>
+                <li><strong>Без повторного приветствия</strong> — не начинает каждое сообщение с «Привет»</li>
+                <li><strong>Без markdown</strong> — обычный текст без звёздочек и решёток</li>
+                <li><strong>Контекст RC CITY</strong> — про подключение отвечает про программу лояльности, не эквайринг</li>
+                <li><strong>isSending флаг</strong> — нет двойных запросов при быстром Enter</li>
+                <li><strong>Fallback</strong> — при ошибке Gemini показывается форма заявки</li>
+            </ul>
+        </div>
+
+        <div class="nav">
+            <a href="/test-chat.php">Запустить диагностику →</a>
+            <a href="/" class="gray">← На главную</a>
+        </div>
+    </div>
+
+    <!-- Подключение чат-виджета -->
+    <script src="/assets/rcb-chat.js"></script>
+</body>
+</html>

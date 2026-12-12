@@ -1,0 +1,92 @@
+{
+    "conversation_id": "2e29a88f3426f82945106c323bfd0ff9",
+    "fields": {
+        "name": {
+            "status": "unknown",
+            "value": null
+        },
+        "company": {
+            "status": "unknown",
+            "value": null
+        },
+        "industry": {
+            "status": "unknown",
+            "value": null
+        },
+        "geography": {
+            "status": "unknown",
+            "value": null
+        },
+        "scale": {
+            "status": "unknown",
+            "value": null
+        },
+        "current_situation": {
+            "status": "unknown",
+            "value": null
+        },
+        "need": {
+            "status": "unknown",
+            "value": null
+        },
+        "problem": {
+            "status": "unknown",
+            "value": null
+        },
+        "implications": {
+            "status": "unknown",
+            "value": null
+        },
+        "desired_result": {
+            "status": "unknown",
+            "value": null
+        },
+        "tools_used": {
+            "status": "unknown",
+            "value": null
+        },
+        "budget": {
+            "status": "unknown",
+            "value": null
+        },
+        "selection_criteria": {
+            "status": "unknown",
+            "value": null
+        },
+        "objections": {
+            "status": "unknown",
+            "value": null
+        },
+        "decision_maker": {
+            "status": "unknown",
+            "value": null
+        },
+        "sales_stage": {
+            "status": "unknown",
+            "value": null
+        },
+        "next_step": {
+            "status": "unknown",
+            "value": null
+        },
+        "contact": {
+            "status": "unknown",
+            "value": null
+        },
+        "audience_type": {
+            "status": "known",
+            "value": "entrepreneur"
+        },
+        "preferred_tariff": {
+            "status": "unknown",
+            "value": null
+        },
+        "industry_scenario": {
+            "status": "unknown",
+            "value": null
+        }
+    },
+    "created_at": 1797056682,
+    "updated_at": 1797056682,
+    "version": 1
+}

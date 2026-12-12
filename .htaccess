@@ -1,0 +1,13 @@
+# RC CITY — production .htaccess
+AddDefaultCharset UTF-8
+
+# Запрет доступа к чувствительным файлам
+<FilesMatch "\.(md|sql|log)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Deny from all
+    </IfModule>
+</FilesMatch>
+

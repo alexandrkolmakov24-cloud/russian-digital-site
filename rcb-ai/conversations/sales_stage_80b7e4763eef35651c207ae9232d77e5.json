@@ -1,0 +1,19 @@
+{
+    "conversation_id": "80b7e4763eef35651c207ae9232d77e5",
+    "stage": "audience_identified",
+    "history": [
+        {
+            "from": "new_contact",
+            "to": "contact_established",
+            "timestamp": 1797056604
+        },
+        {
+            "from": "contact_established",
+            "to": "audience_identified",
+            "timestamp": 1797056635
+        }
+    ],
+    "created_at": 1797056604,
+    "updated_at": 1797056635,
+    "version": 1
+}

@@ -1,0 +1,22 @@
+# ТЕСТОВАЯ ВЕРСИЯ — запрет индексации
+Header set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet"
+
+# Запрет доступа к чувствительным файлам
+<FilesMatch "\.(md|sql|log|json)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Запрет доступа к PHP-файлам кроме разрешённых
+<FilesMatch "^(config|knowledge_loader|ai-engine|ai-extractor|conversation|client_card|sales_stages|disc_adapter|leads|lead_manager|storage|notification_queue|telegram_notifier|crm_db)\.php$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Deny from all
+    </IfModule>
+</FilesMatch>

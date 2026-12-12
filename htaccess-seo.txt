@@ -1,0 +1,94 @@
+# =====================================================================
+# htaccess-seo.txt — правила для корневого .htaccess (Apache 2.2, SpaceWeb)
+# Подготовлено 2026-11-17. Файл САМ по себе не работает: содержимое нужно
+# добавить в .htaccess в корне сайта (рядом с index.html). Если .htaccess уже
+# есть на хостинге, не перезаписывайте его, а добавьте эти блоки в начало.
+# Каждый блок независим, можно включать по одному и проверять сайт после каждого.
+# После заливки проверьте: http://, https://, www и страницу без / на конце.
+# =====================================================================
+
+AddDefaultCharset UTF-8
+
+# ---------------------------------------------------------------------
+# 1. Склейка зеркал: www и http -> https без www (ОДИН 301-редирект)
+#    Главное зеркало: https://русскийцифровой.рф/  (на сервере это punycode)
+#    Если после включения сайт уходит в бесконечный редирект, значит хостинг
+#    передаёт протокол иначе: замените условие на строку с X-Forwarded-Proto
+#    (см. комментарий ниже) или напишите мне, как у вас определяется HTTPS.
+# ---------------------------------------------------------------------
+RewriteEngine On
+
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://xn--b1aladcb5ablegayu2a.xn--p1ai%{REQUEST_URI} [R=301,L]
+
+# Вариант, если сайт стоит за прокси и %{HTTPS} всегда off:
+# RewriteCond %{HTTP:X-Forwarded-Proto} !https [OR]
+# RewriteCond %{HTTP_HOST} ^www\. [NC]
+# RewriteRule ^ https://xn--b1aladcb5ablegayu2a.xn--p1ai%{REQUEST_URI} [R=301,L]
+
+# ---------------------------------------------------------------------
+# 2. Дубли /index.html -> адрес со слэшем (в ссылках на сайте сейчас
+#    используются адреса вида /tarify-rc-city/index.html; поисковик видит
+#    два адреса одной страницы, этот редирект их склеивает)
+# ---------------------------------------------------------------------
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*/)?index\.html$ https://xn--b1aladcb5ablegayu2a.xn--p1ai/$1 [R=301,L]
+
+# ---------------------------------------------------------------------
+# 3. Защита js/css от хотлинка (из htaccess-hotlink.txt, без изменений)
+# ---------------------------------------------------------------------
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^https?://([a-z0-9-]+\.)?(xn--b1aladcb5ablegayu2a\.xn--p1ai|konturbiz\.ru)(/|$) [NC]
+RewriteRule ^(js|css)/ - [F,NC]
+
+# ---------------------------------------------------------------------
+# 4. Заголовки безопасности (нужен mod_headers; если модуля нет, блок
+#    просто пропускается). HSTS без preload и includeSubDomains: так
+#    безопаснее, пока вы не проверили все поддомены.
+# ---------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  Header unset X-Powered-By
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 5. Сжатие (HTML, CSS, JS, SVG, JSON, XML, TXT)
+# ---------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/x-javascript text/javascript
+  AddOutputFilterByType DEFLATE application/json application/xml application/ld+json image/svg+xml
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 6. Кеш браузера: статика надолго (css/js подключены с ?v=..., при смене
+#    версии обновятся), HTML всегда проверяется заново
+# ---------------------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/png  "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType application/pdf "access plus 1 month"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 7. Что нельзя сделать в .htaccess (делается в панели SpaceWeb или php.ini):
+#    - скрыть версию Apache (ServerTokens Prod / ServerSignature Off):
+#      настройка уровня сервера, у хостинга обычно уже скрыта; проверить
+#      можно заголовком Server в ответе сайта.
+#    - скрыть версию PHP: в .user.ini или в настройках PHP в панели
+#      поставить  expose_php = Off
+# ---------------------------------------------------------------------

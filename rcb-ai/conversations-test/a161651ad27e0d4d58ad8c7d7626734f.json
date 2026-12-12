@@ -1,0 +1,18 @@
+{
+    "id": "a161651ad27e0d4d58ad8c7d7626734f",
+    "messages": [
+        {
+            "role": "user",
+            "text": "привет",
+            "timestamp": 1797056423
+        },
+        {
+            "role": "assistant",
+            "text": "Здравствуйте. Подскажите, как к вам обращаться?",
+            "timestamp": 1797056423
+        }
+    ],
+    "created_at": 1797056423,
+    "updated_at": 1797056423,
+    "version": 2
+}
